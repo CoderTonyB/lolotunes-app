@@ -1,0 +1,1 @@
+import{i as e}from"./alphaTab.core-C-8E99nJ.js";e.initializeWorker();
